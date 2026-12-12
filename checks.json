@@ -1,0 +1,24 @@
+{
+  "exact_pairs": [
+    true,
+    true,
+    true
+  ],
+  "recorder": {
+    "logged_byte_identical": 25,
+    "probes": 25
+  },
+  "repeated_groups": [
+    {
+      "items": 20,
+      "repeats": 5,
+      "unstable": 3
+    },
+    {
+      "items": 20,
+      "repeats": 5,
+      "unstable": 4
+    }
+  ],
+  "schema": 1
+}

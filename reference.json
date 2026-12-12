@@ -1,0 +1,30 @@
+{
+  "first_group_unstable": {
+    "count": 3,
+    "denominator": 20
+  },
+  "pair_one_exact": {
+    "count": 1,
+    "denominator": 1
+  },
+  "pair_three_exact": {
+    "count": 1,
+    "denominator": 1
+  },
+  "pair_two_exact": {
+    "count": 1,
+    "denominator": 1
+  },
+  "recorder_exact": {
+    "count": 25,
+    "denominator": 25
+  },
+  "repetitions_per_item": {
+    "count": 5,
+    "denominator": null
+  },
+  "second_group_unstable": {
+    "count": 4,
+    "denominator": 20
+  }
+}
