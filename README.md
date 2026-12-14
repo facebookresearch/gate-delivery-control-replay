@@ -18,3 +18,7 @@ The replay prints JSON only after every result matches the frozen comparison. Fa
 ## Scope
 
 Two cohorts of 20 benign items had 3 and 4 unstable items respectively, across five repeats per item. Three separate rerun-pair checks were exact (each denominator is one pair); the recorder retained byte-identical outputs for 25 of 25 probes. These are different checks; their denominators cannot be added. No attack, scoring, gate decision, live recording, or main paper outcome is reproduced. See [DATA.md](DATA.md) and [NOTICE.md](NOTICE.md).
+
+## License
+
+The reader code uses the MIT license in [LICENSE](LICENSE).
